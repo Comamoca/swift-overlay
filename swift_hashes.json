@@ -1,4 +1,18 @@
 {
+  "6.4.4": {
+    "x86_64-linux": {
+      "url": "https://download.swift.org/swift-6.4.4-release/ubi9/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-ubi9.tar.gz",
+      "sha256": "sha256-rr5QdQiscz/H0hQH7/Wa5fgk5OdNbKrfeyzDgzCrQTY="
+    },
+    "aarch64-linux": {
+      "url": "https://download.swift.org/swift-6.4.4-release/ubi9-aarch64/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-ubi9-aarch64.tar.gz",
+      "sha256": "sha256-7Pwnj96dSfxSqnSjndXK9ZGZTzGATR3Z8LRNIS2cgbQ="
+    },
+    "aarch64-darwin": {
+      "url": "https://download.swift.org/swift-6.4.4-release/xcode/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-osx.pkg",
+      "sha256": "sha256-jsuRSu6YbqBHdthFoclAkpP/El4hKUV2O7aJB1bABeE="
+    }
+  },
   "6.4.3": {
     "x86_64-linux": {
       "url": "https://download.swift.org/swift-6.4.3-release/ubi9/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE-ubi9.tar.gz",
@@ -123,20 +137,6 @@
     "aarch64-darwin": {
       "url": "https://download.swift.org/swift-6.2.4-release/xcode/swift-6.2.4-RELEASE/swift-6.2.4-RELEASE-osx.pkg",
       "sha256": "sha256-nJRjf9qDEpAaCOVyplHDoYpnJomthn+WySV7Q3dRWek="
-    }
-  },
-  "6.2.3": {
-    "x86_64-linux": {
-      "url": "https://download.swift.org/swift-6.2.3-release/ubi9/swift-6.2.3-RELEASE/swift-6.2.3-RELEASE-ubi9.tar.gz",
-      "sha256": "sha256-pDOZqtnVsZ99fW+I7RkSnKavrzS7a0VcoB5hqY7EJfI="
-    },
-    "aarch64-linux": {
-      "url": "https://download.swift.org/swift-6.2.3-release/ubi9-aarch64/swift-6.2.3-RELEASE/swift-6.2.3-RELEASE-ubi9-aarch64.tar.gz",
-      "sha256": "sha256-xoRTG0CSbB/BOWof+3u0WghPD1ye//u/CBa1SmkNvxI="
-    },
-    "aarch64-darwin": {
-      "url": "https://download.swift.org/swift-6.2.3-release/xcode/swift-6.2.3-RELEASE/swift-6.2.3-RELEASE-osx.pkg",
-      "sha256": "sha256-we2Ez1QyhsVJyqzMR+C0fYxhw8j+284SBd7cvr52Aag="
     }
   },
   "nightly": {
